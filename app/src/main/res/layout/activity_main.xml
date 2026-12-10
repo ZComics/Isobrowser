@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0B0E14">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center_vertical"
+        android:background="#141923">
+
+        <TextView
+            android:id="@+id/tvVpnStatus"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="VPN: Detecting..."
+            android:textColor="#10B981"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <Button
+            android:id="@+id/btnSyncVpn"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:text="Sync VPN"
+            android:textSize="11sp"
+            android:paddingHorizontal="10dp"
+            android:layout_marginEnd="6dp"
+            android:backgroundTint="#059669"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnScanScript"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:text="Scan &amp; Script"
+            android:textSize="11sp"
+            android:paddingHorizontal="10dp"
+            android:backgroundTint="#2563EB"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        android:paddingBottom="8dp"
+        android:gravity="center_vertical"
+        android:background="#141923">
+
+        <Spinner
+            android:id="@+id/spinnerProfile"
+            android:layout_width="115dp"
+            android:layout_height="38dp"
+            android:background="#1F2636"
+            android:layout_marginEnd="6dp" />
+
+        <EditText
+            android:id="@+id/etUrl"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:hint="https://x.com"
+            android:text="https://browserleaks.com/ip"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B"
+            android:textSize="13sp"
+            android:singleLine="true"
+            android:imeOptions="actionGo"
+            android:paddingHorizontal="10dp"
+            android:background="#0D1119" />
+
+        <Button
+            android:id="@+id/btnGo"
+            android:layout_width="56dp"
+            android:layout_height="38dp"
+            android:text="GO"
+            android:textSize="12sp"
+            android:layout_marginStart="6dp"
+            android:backgroundTint="#3B82F6"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/webContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
